@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "project": "tarun-tej-portfolio",
   "title": "Tarun’s engineering resource shelf",
-  "fetchedAt": "2026-12-03T03:12:33.858Z",
-  "attemptedAt": "2026-12-03T03:12:16.749Z",
+  "fetchedAt": "2026-12-04T04:51:07.850Z",
+  "attemptedAt": "2026-12-04T04:50:50.749Z",
   "status": "live",
   "errors": [],
   "excludedSeeds": [],
@@ -37,20 +37,20 @@
         "student-projects",
         "web-development"
       ],
-      "stars": 3938,
+      "stars": 3936,
       "forks": 0,
       "pushedAt": "2026-06-30T14:35:59.000Z",
       "license": null,
       "category": "web",
       "sourceQuery": "topic:web-development",
-      "fetchedAt": "2026-12-03T03:12:20.233Z",
+      "fetchedAt": "2026-12-04T04:50:54.186Z",
       "provenance": "github",
       "stale": false,
       "sourceQueries": [
         "topic:web-development"
       ],
-      "score": 84.99,
-      "reason": "Web engineering resource; 3938 GitHub stars."
+      "score": 84.97,
+      "reason": "Web engineering resource; 3936 GitHub stars."
     },
     {
       "id": 92241502,
@@ -64,20 +64,20 @@
         "software-engineering",
         "web-development"
       ],
-      "stars": 7165,
-      "forks": 1702,
+      "stars": 7166,
+      "forks": 1701,
       "pushedAt": "2026-01-03T19:47:46.000Z",
       "license": "MIT",
       "category": "web",
       "sourceQuery": "topic:web-development",
-      "fetchedAt": "2026-12-03T03:12:20.233Z",
+      "fetchedAt": "2026-12-04T04:50:54.186Z",
       "provenance": "github",
       "stale": false,
       "sourceQueries": [
         "topic:web-development"
       ],
       "score": 84.5,
-      "reason": "Web engineering resource; 7165 GitHub stars."
+      "reason": "Web engineering resource; 7166 GitHub stars."
     },
     {
       "id": 1445663842,
@@ -106,20 +106,20 @@
         "web-development",
         "website-reconstruction"
       ],
-      "stars": 906,
+      "stars": 930,
       "forks": 57,
       "pushedAt": "2026-11-17T08:54:35.000Z",
       "license": "Apache-2.0",
       "category": "web",
       "sourceQuery": "topic:web-development",
-      "fetchedAt": "2026-12-03T03:12:20.233Z",
+      "fetchedAt": "2026-12-04T04:50:54.186Z",
       "provenance": "github",
       "stale": false,
       "sourceQueries": [
         "topic:web-development"
       ],
-      "score": 84.37,
-      "reason": "Web engineering resource; 906 GitHub stars."
+      "score": 84.4,
+      "reason": "Web engineering resource; 930 GitHub stars."
     },
     {
       "id": 376740449,
@@ -154,13 +154,13 @@
       "license": null,
       "category": "web",
       "sourceQuery": "topic:web-development",
-      "fetchedAt": "2026-12-03T03:12:20.233Z",
+      "fetchedAt": "2026-12-04T04:50:54.186Z",
       "provenance": "github",
       "stale": false,
       "sourceQueries": [
         "topic:web-development"
       ],
-      "score": 83.47,
+      "score": 83.46,
       "reason": "Web engineering resource; 1735 GitHub stars."
     },
     {
@@ -188,7 +188,7 @@
       "license": "MIT",
       "category": "web",
       "sourceQuery": "topic:web-development",
-      "fetchedAt": "2026-12-03T03:12:20.233Z",
+      "fetchedAt": "2026-12-04T04:50:54.186Z",
       "provenance": "github",
       "stale": false,
       "sourceQueries": [
@@ -222,20 +222,20 @@
         "systems",
         "web-development"
       ],
-      "stars": 85113,
-      "forks": 11680,
+      "stars": 85118,
+      "forks": 11683,
       "pushedAt": "2026-11-28T05:57:08.000Z",
       "license": null,
       "category": "web",
       "sourceQuery": "topic:web-development",
-      "fetchedAt": "2026-12-03T03:12:20.233Z",
+      "fetchedAt": "2026-12-04T04:50:54.186Z",
       "provenance": "github",
       "stale": false,
       "sourceQueries": [
         "topic:web-development"
       ],
-      "score": 64.52,
-      "reason": "Web engineering resource; 85113 GitHub stars."
+      "score": 64.49,
+      "reason": "Web engineering resource; 85118 GitHub stars."
     },
     {
       "id": 107111421,
@@ -259,20 +259,20 @@
         "rules",
         "web-development"
       ],
-      "stars": 74915,
+      "stars": 74925,
       "forks": 6772,
       "pushedAt": "2026-10-31T05:44:22.000Z",
       "license": "MIT",
       "category": "web",
       "sourceQuery": "topic:web-development",
-      "fetchedAt": "2026-12-03T03:12:20.233Z",
+      "fetchedAt": "2026-12-04T04:50:54.186Z",
       "provenance": "github",
       "stale": false,
       "sourceQueries": [
         "topic:web-development"
       ],
-      "score": 63.55,
-      "reason": "Web engineering resource; 74915 GitHub stars."
+      "score": 63.52,
+      "reason": "Web engineering resource; 74925 GitHub stars."
     },
     {
       "id": 307489284,
@@ -285,20 +285,20 @@
         "web-application",
         "web-development"
       ],
-      "stars": 33558,
-      "forks": 2803,
-      "pushedAt": "2026-12-03T02:37:25.000Z",
+      "stars": 33565,
+      "forks": 2801,
+      "pushedAt": "2026-12-04T04:46:16.000Z",
       "license": "MIT",
       "category": "web",
       "sourceQuery": "topic:web-development",
-      "fetchedAt": "2026-12-03T03:12:20.233Z",
+      "fetchedAt": "2026-12-04T04:50:54.186Z",
       "provenance": "github",
       "stale": false,
       "sourceQueries": [
         "topic:web-development"
       ],
       "score": 62.63,
-      "reason": "Web engineering resource; 33558 GitHub stars."
+      "reason": "Web engineering resource; 33565 GitHub stars."
     },
     {
       "id": 56717493,
@@ -318,20 +318,20 @@
         "twitter-cards",
         "web-development"
       ],
-      "stars": 30266,
+      "stars": 30268,
       "forks": 1904,
       "pushedAt": "2026-11-24T04:35:47.000Z",
       "license": null,
       "category": "web",
       "sourceQuery": "topic:web-development",
-      "fetchedAt": "2026-12-03T03:12:20.233Z",
+      "fetchedAt": "2026-12-04T04:50:54.186Z",
       "provenance": "github",
       "stale": false,
       "sourceQueries": [
         "topic:web-development"
       ],
-      "score": 62.17,
-      "reason": "Web engineering resource; 30266 GitHub stars."
+      "score": 62.14,
+      "reason": "Web engineering resource; 30268 GitHub stars."
     },
     {
       "id": 654870350,
@@ -348,20 +348,20 @@
         "web-development",
         "web-framework"
       ],
-      "stars": 25577,
-      "forks": 1128,
-      "pushedAt": "2026-12-03T01:56:55.000Z",
+      "stars": 25582,
+      "forks": 1127,
+      "pushedAt": "2026-12-04T02:08:57.000Z",
       "license": null,
       "category": "web",
       "sourceQuery": "topic:web-development",
-      "fetchedAt": "2026-12-03T03:12:20.233Z",
+      "fetchedAt": "2026-12-04T04:50:54.186Z",
       "provenance": "github",
       "stale": false,
       "sourceQueries": [
         "topic:web-development"
       ],
       "score": 62.04,
-      "reason": "Web engineering resource; 25577 GitHub stars."
+      "reason": "Web engineering resource; 25582 GitHub stars."
     },
     {
       "id": 105379569,
@@ -377,20 +377,20 @@
         "web-development",
         "websockets"
       ],
-      "stars": 25025,
-      "forks": 1935,
+      "stars": 25028,
+      "forks": 1937,
       "pushedAt": "2026-12-02T15:37:43.000Z",
       "license": "Apache-2.0",
       "category": "web",
       "sourceQuery": "topic:web-development",
-      "fetchedAt": "2026-12-03T03:12:20.233Z",
+      "fetchedAt": "2026-12-04T04:50:54.186Z",
       "provenance": "github",
       "stale": false,
       "sourceQueries": [
         "topic:web-development"
       ],
-      "score": 61.98,
-      "reason": "Web engineering resource; 25025 GitHub stars."
+      "score": 61.95,
+      "reason": "Web engineering resource; 25028 GitHub stars."
     },
     {
       "id": 117372806,
@@ -414,20 +414,20 @@
         "js-questions",
         "web-development"
       ],
-      "stars": 43993,
+      "stars": 43994,
       "forks": 5911,
       "pushedAt": "2026-10-05T08:51:50.000Z",
       "license": "MIT",
       "category": "web",
       "sourceQuery": "topic:web-development",
-      "fetchedAt": "2026-12-03T03:12:20.233Z",
+      "fetchedAt": "2026-12-04T04:50:54.186Z",
       "provenance": "github",
       "stale": false,
       "sourceQueries": [
         "topic:web-development"
       ],
-      "score": 61.83,
-      "reason": "Web engineering resource; 43993 GitHub stars."
+      "score": 61.81,
+      "reason": "Web engineering resource; 43994 GitHub stars."
     },
     {
       "id": 86075041,
@@ -451,20 +451,20 @@
         "vector",
         "visualization"
       ],
-      "stars": 5377,
+      "stars": 5378,
       "forks": 184,
       "pushedAt": "2026-10-28T00:50:04.000Z",
       "license": "Apache-2.0",
       "category": "creative",
       "sourceQuery": "topic:creative-coding",
-      "fetchedAt": "2026-12-03T03:12:29.106Z",
+      "fetchedAt": "2026-12-04T04:51:02.993Z",
       "provenance": "github",
       "stale": false,
       "sourceQueries": [
         "topic:creative-coding"
       ],
-      "score": 87.75,
-      "reason": "Creative coding and visualization resource; 5377 GitHub stars."
+      "score": 87.73,
+      "reason": "Creative coding and visualization resource; 5378 GitHub stars."
     },
     {
       "id": 942128149,
@@ -489,7 +489,7 @@
       "license": null,
       "category": "creative",
       "sourceQuery": "topic:creative-coding",
-      "fetchedAt": "2026-12-03T03:12:29.106Z",
+      "fetchedAt": "2026-12-04T04:51:02.993Z",
       "provenance": "github",
       "stale": false,
       "sourceQueries": [
@@ -524,20 +524,20 @@
         "svg-editor",
         "vector-graphics"
       ],
-      "stars": 28102,
-      "forks": 1346,
-      "pushedAt": "2026-12-03T01:08:06.000Z",
+      "stars": 28120,
+      "forks": 1347,
+      "pushedAt": "2026-12-04T00:00:40.000Z",
       "license": "Apache-2.0",
       "category": "creative",
       "sourceQuery": "topic:creative-coding",
-      "fetchedAt": "2026-12-03T03:12:29.106Z",
+      "fetchedAt": "2026-12-04T04:51:02.993Z",
       "provenance": "github",
       "stale": false,
       "sourceQueries": [
         "topic:creative-coding"
       ],
       "score": 77.24,
-      "reason": "Creative coding and visualization resource; 28102 GitHub stars."
+      "reason": "Creative coding and visualization resource; 28120 GitHub stars."
     },
     {
       "id": 8424040,
@@ -557,21 +557,21 @@
         "processing",
         "sound"
       ],
-      "stars": 24478,
-      "forks": 3941,
-      "pushedAt": "2026-12-02T15:58:13.000Z",
+      "stars": 24486,
+      "forks": 3942,
+      "pushedAt": "2026-12-03T22:52:50.000Z",
       "license": "LGPL-2.1",
       "category": "creative",
       "sourceQuery": "repo:processing/p5.js",
-      "fetchedAt": "2026-12-03T03:12:33.858Z",
+      "fetchedAt": "2026-12-04T04:51:07.850Z",
       "provenance": "github",
       "stale": false,
       "sourceQueries": [
         "topic:creative-coding",
         "repo:processing/p5.js"
       ],
-      "score": 76.93,
-      "reason": "Creative coding and visualization resource; 24478 GitHub stars."
+      "score": 76.94,
+      "reason": "Creative coding and visualization resource; 24486 GitHub stars."
     },
     {
       "id": 1389011744,
@@ -600,20 +600,20 @@
         "video-production",
         "webgl"
       ],
-      "stars": 24334,
-      "forks": 3219,
+      "stars": 25039,
+      "forks": 3311,
       "pushedAt": "2026-11-26T09:48:06.000Z",
       "license": null,
       "category": "creative",
       "sourceQuery": "topic:creative-coding",
-      "fetchedAt": "2026-12-03T03:12:29.106Z",
+      "fetchedAt": "2026-12-04T04:51:02.993Z",
       "provenance": "github",
       "stale": false,
       "sourceQueries": [
         "topic:creative-coding"
       ],
-      "score": 76.75,
-      "reason": "Creative coding and visualization resource; 24334 GitHub stars."
+      "score": 76.78,
+      "reason": "Creative coding and visualization resource; 25039 GitHub stars."
     },
     {
       "id": 345337,
@@ -639,11 +639,11 @@
       ],
       "stars": 10477,
       "forks": 2565,
-      "pushedAt": "2026-12-02T06:51:15.000Z",
+      "pushedAt": "2026-12-03T07:08:36.000Z",
       "license": null,
       "category": "creative",
       "sourceQuery": "topic:creative-coding",
-      "fetchedAt": "2026-12-03T03:12:29.106Z",
+      "fetchedAt": "2026-12-04T04:51:02.993Z",
       "provenance": "github",
       "stale": false,
       "sourceQueries": [
@@ -668,20 +668,20 @@
         "prompts",
         "threejs"
       ],
-      "stars": 17031,
-      "forks": 1845,
+      "stars": 17119,
+      "forks": 1855,
       "pushedAt": "2026-10-13T14:46:44.000Z",
       "license": "MIT",
       "category": "creative",
       "sourceQuery": "topic:creative-coding",
-      "fetchedAt": "2026-12-03T03:12:29.106Z",
+      "fetchedAt": "2026-12-04T04:51:02.993Z",
       "provenance": "github",
       "stale": false,
       "sourceQueries": [
         "topic:creative-coding"
       ],
-      "score": 74.94,
-      "reason": "Creative coding and visualization resource; 17031 GitHub stars."
+      "score": 74.93,
+      "reason": "Creative coding and visualization resource; 17119 GitHub stars."
     },
     {
       "id": 81895167,
@@ -698,20 +698,20 @@
         "visual-art",
         "web-component"
       ],
-      "stars": 6085,
+      "stars": 6084,
       "forks": 213,
       "pushedAt": "2026-12-01T01:28:40.000Z",
       "license": "MIT",
       "category": "creative",
       "sourceQuery": "topic:creative-coding",
-      "fetchedAt": "2026-12-03T03:12:29.106Z",
+      "fetchedAt": "2026-12-04T04:51:02.993Z",
       "provenance": "github",
       "stale": false,
       "sourceQueries": [
         "topic:creative-coding"
       ],
-      "score": 73.87,
-      "reason": "Creative coding and visualization resource; 6085 GitHub stars."
+      "score": 73.84,
+      "reason": "Creative coding and visualization resource; 6084 GitHub stars."
     },
     {
       "id": 72586805,
@@ -737,20 +737,20 @@
         "shaders",
         "webgl"
       ],
-      "stars": 15682,
+      "stars": 15686,
       "forks": 1035,
       "pushedAt": "2026-07-21T15:01:30.000Z",
       "license": null,
       "category": "creative",
       "sourceQuery": "topic:creative-coding",
-      "fetchedAt": "2026-12-03T03:12:29.106Z",
+      "fetchedAt": "2026-12-04T04:51:02.993Z",
       "provenance": "github",
       "stale": false,
       "sourceQueries": [
         "topic:creative-coding"
       ],
-      "score": 73.28,
-      "reason": "Creative coding and visualization resource; 15682 GitHub stars."
+      "score": 73.27,
+      "reason": "Creative coding and visualization resource; 15686 GitHub stars."
     },
     {
       "id": 1342930695,
@@ -774,20 +774,20 @@
         "typography",
         "web-design"
       ],
-      "stars": 5681,
-      "forks": 797,
+      "stars": 5711,
+      "forks": 800,
       "pushedAt": "2026-09-30T13:31:42.000Z",
       "license": "MIT",
       "category": "creative",
       "sourceQuery": "topic:creative-coding",
-      "fetchedAt": "2026-12-03T03:12:29.106Z",
+      "fetchedAt": "2026-12-04T04:51:02.993Z",
       "provenance": "github",
       "stale": false,
       "sourceQueries": [
         "topic:creative-coding"
       ],
-      "score": 72.29,
-      "reason": "Creative coding and visualization resource; 5681 GitHub stars."
+      "score": 72.28,
+      "reason": "Creative coding and visualization resource; 5711 GitHub stars."
     },
     {
       "id": 1381356320,
@@ -816,26 +816,26 @@
         "procedural-generation",
         "skill"
       ],
-      "stars": 2606,
-      "forks": 233,
+      "stars": 2662,
+      "forks": 241,
       "pushedAt": "2026-11-05T20:35:49.000Z",
       "license": "Apache-2.0",
       "category": "creative",
       "sourceQuery": "topic:creative-coding",
-      "fetchedAt": "2026-12-03T03:12:29.106Z",
+      "fetchedAt": "2026-12-04T04:51:02.993Z",
       "provenance": "github",
       "stale": false,
       "sourceQueries": [
         "topic:creative-coding"
       ],
-      "score": 71.39,
-      "reason": "Creative coding and visualization resource; 2606 GitHub stars."
+      "score": 71.41,
+      "reason": "Creative coding and visualization resource; 2662 GitHub stars."
     },
     {
       "id": 1452733335,
       "fullName": "fengyiqicoder/awesome-fable-5.2",
       "url": "https://github.com/fengyiqicoder/awesome-fable-5.2",
-      "description": "Games, 3D worlds and web pages built with Claude Fable 5.2 that you can actually open — 279 live works (every link checked) + 164 video demos, each with a GIF preview and creator credit. Updated daily.",
+      "description": "Games, 3D worlds and web pages built with Claude Fable 5.2 that you can actually open — 286 live works (every link checked) + 165 video demos, each with a GIF preview and creator credit. Updated daily.",
       "topics": [
         "ai-games",
         "ai-generated",
@@ -856,20 +856,20 @@
         "vibe-coding",
         "webgl"
       ],
-      "stars": 1825,
-      "forks": 111,
-      "pushedAt": "2026-12-03T02:37:47.000Z",
+      "stars": 1902,
+      "forks": 112,
+      "pushedAt": "2026-12-04T03:06:45.000Z",
       "license": "CC0-1.0",
       "category": "creative",
       "sourceQuery": "topic:creative-coding",
-      "fetchedAt": "2026-12-03T03:12:29.106Z",
+      "fetchedAt": "2026-12-04T04:51:02.993Z",
       "provenance": "github",
       "stale": false,
       "sourceQueries": [
         "topic:creative-coding"
       ],
-      "score": 71.31,
-      "reason": "Creative coding and visualization resource; 1825 GitHub stars."
+      "score": 71.4,
+      "reason": "Creative coding and visualization resource; 1902 GitHub stars."
     }
   ]
 }
