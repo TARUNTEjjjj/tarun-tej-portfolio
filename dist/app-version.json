@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "project": "tarun-tej-portfolio",
-  "version": "525f6280e84003699fe797d0789a2bae64e173a6266c5178ac63d7ecb72e27f0",
+  "version": "3762b52c86bfee10f3f41294432f7e43529a6f38699050857f854051b0060c83",
   "workers": [
     {
       "scope": "/",
       "script": "/offline-resources-worker.js",
-      "version": "525f6280e84003699fe797d0789a2bae64e173a6266c5178ac63d7ecb72e27f0"
+      "version": "3762b52c86bfee10f3f41294432f7e43529a6f38699050857f854051b0060c83"
     },
     {
       "scope": "/resources/",
       "script": "/resources/offline-worker.js",
-      "version": "525f6280e84003699fe797d0789a2bae64e173a6266c5178ac63d7ecb72e27f0"
+      "version": "3762b52c86bfee10f3f41294432f7e43529a6f38699050857f854051b0060c83"
     }
   ]
 }
